@@ -27,11 +27,8 @@ Medicine labels are long and printed in tiny text Many people never read them, s
 ## Technologies used
 
 - HTML, CSS, JavaScript
-- [Node.js/Express, Python/Flask, Django, etc.]
-- [Database, if used]
-- [Nginx, Apache, Docker, etc.]
-- [Testing tools, if used]
-
+- Python
+- JSON
 ## Project structure
 
 ```
